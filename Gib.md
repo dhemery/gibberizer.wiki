@@ -1,0 +1,1 @@
+A **gib** (pronounced like _jib_) is a string of gibberish created by Gibberizer.
